@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The threshold may be increased beyond the face dimension so the total face count is positive. An error of one already forces a cube face.",
+      "clause": "simple",
+      "conclusion": "The simple condition tests the number of incident facets at every vertex in the full ambient dimension. Theorem 1.4 item four in De Loera and coauthors records Kalai's proportion result. Their Section 2 and the cited facet average also give the estimate in the triangle-free case. Counting cubical faces gives the product form of the proportion inequality.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. The simple condition tests the number of incident facets at every vertex in the full ambient dimension.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. Theorem 1.4 item four in De Loera and coauthors records Kalai's proportion result. Their Section 2 and the cited facet average also give the estimate in the triangle-free case. Counting cubical faces gives the product form of the proportion inequality.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. The simple condition tests the number of incident facets at every vertex in the full ambient dimension.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. The threshold may be increased beyond the face dimension so the total face count is positive. An error of one already forces a cube face.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. The simple condition tests the number of incident facets at every vertex in the full ambient dimension.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The threshold may be increased beyond the face dimension so the total face count is positive. An error of one already forces a cube face.",
+      "clause": "triangles",
+      "conclusion": "The extra assumption excludes every two-face with exactly three vertices, including those within counted faces. Theorem 1.4 item four in De Loera and coauthors records Kalai's proportion result. Their Section 2 and the cited facet average also give the estimate in the triangle-free case. Counting cubical faces gives the product form of the proportion inequality.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. The extra assumption excludes every two-face with exactly three vertices, including those within counted faces.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. Theorem 1.4 item four in De Loera and coauthors records Kalai's proportion result. Their Section 2 and the cited facet average also give the estimate in the triangle-free case. Counting cubical faces gives the product form of the proportion inequality.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. The extra assumption excludes every two-face with exactly three vertices, including those within counted faces.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. The threshold may be increased beyond the face dimension so the total face count is positive. An error of one already forces a cube face.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. The extra assumption excludes every two-face with exactly three vertices, including those within counted faces.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The threshold may be increased beyond the face dimension so the total face count is positive. An error of one already forces a cube face.",
+      "clause": "most",
+      "conclusion": "For each positive real error the threshold can depend on both the error and the requested face dimension. Theorem 1.4 item four in De Loera and coauthors records Kalai's proportion result. Their Section 2 and the cited facet average also give the estimate in the triangle-free case. Counting cubical faces gives the product form of the proportion inequality.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. For each positive real error the threshold can depend on both the error and the requested face dimension.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. Theorem 1.4 item four in De Loera and coauthors records Kalai's proportion result. Their Section 2 and the cited facet average also give the estimate in the triangle-free case. Counting cubical faces gives the product form of the proportion inequality.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. For each positive real error the threshold can depend on both the error and the requested face dimension.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. The threshold may be increased beyond the face dimension so the total face count is positive. An error of one already forces a cube face.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. For each positive real error the threshold can depend on both the error and the requested face dimension.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The threshold may be increased beyond the face dimension so the total face count is positive. An error of one already forces a cube face.",
+      "clause": "proportion",
+      "conclusion": "The count of cubical faces is strictly above the stated fraction of the total face count. Theorem 1.4 item four in De Loera and coauthors records Kalai's proportion result. Their Section 2 and the cited facet average also give the estimate in the triangle-free case. Counting cubical faces gives the product form of the proportion inequality.",
+      "definitions": "Supporting hyperplanes identify the exposed generating subsets of the finite convex hull. The count of cubical faces is strictly above the stated fraction of the total face count.",
+      "dependencies": "Faces of faces remain faces, and supporting subsets represent the nonempty polytope face poset. Theorem 1.4 item four in De Loera and coauthors records Kalai's proportion result. Their Section 2 and the cited facet average also give the estimate in the triangle-free case. Counting cubical faces gives the product form of the proportion inequality.",
+      "hypotheses": "The finite nonempty hull has the announced ambient dimension. Any additional simplicity or exclusion premise is part of the target's scope. The count of cubical faces is strictly above the stated fraction of the total face count.",
+      "nonvacuity": "Finite convex hulls of simplices and regular cubes provide actual members of the admitted class. The threshold may be increased beyond the face dimension so the total face count is positive. An error of one already forces a cube face.",
+      "quantifiers": "The dimensional and threshold variables range over naturals, with the original order of quantification preserved. The count of cubical faces is strictly above the stated fraction of the total face count.",
+      "scope_and_credit": "The clause is located in the fixed Garden edition. The inventory distinguishes Kalai's initial claims and the later cited results according to their domain.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b0d4da5c17d97a63190ba1f9a638a05dc556998746a440f4f5aae9d79b2e2e88",
+  "repository": "lean4human/L4H-20261216-065606-6C25-AsymptoticCubeFractionWithoutTriangles",
+  "reviewer_operation": "site-review-k9OiTc1rBQSP_Zw3nozazgo20OAYNavHSY9rDKszwqQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Theorem 1.4 item four in De Loera and coauthors records Kalai's proportion result. Their Section 2 and the cited facet average also give the estimate in the triangle-free case. Counting cubical faces gives the product form of the proportion inequality. The Lean target covers the assigned passage with its dimensional and combinatorial scope accounted for.",
+  "source_digest": "3f50afc342852f224bf3b488538fbe9872e01e55bed3f6a355187db3b4ef2105",
+  "target_id": "proposition"
+}

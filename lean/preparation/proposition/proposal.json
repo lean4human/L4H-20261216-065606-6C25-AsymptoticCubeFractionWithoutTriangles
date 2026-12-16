@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "simple polytopes",
+      "id": "simple",
+      "lean_fragment": "simple778 S →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "without 2-faces which are triangles",
+      "id": "triangles",
+      "lean_fragment": "∀ T ∈ faces778 S 2, f778 T 0 ≠ 3",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "must have most",
+      "id": "most",
+      "lean_fragment": "∀ ε : ℝ, 0 < ε → ∃ D : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "combinatorially isomorphic",
+      "id": "proportion",
+      "lean_fragment": "(1 - ε) * (f778 S k : ℝ) < (cubical778 S k : ℝ)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-5a90a2952f5d3abf0e8a0b2303619f191cfe0274",
+  "reading": {
+    "en": {
+      "contribution": "The proportion controls the exceptional faces even when their number grows.",
+      "credit": "The Garden records Kalai’s proportion result under the explicit exclusion of triangles.",
+      "motivation": "How frequent must cubical faces become once triangles are excluded?",
+      "statement": "For every integer $k\\ge1$ and every $\\varepsilon>0$, in all sufficiently high-dimensional simple polytopes without triangular two-faces, more than a fraction $1-\\varepsilon$ of the $k$-faces are combinatorially cubes.",
+      "title": "Most faces are cubes in simple polytopes without triangles"
+    },
+    "zh": {
+      "contribution": "即使例外面的个数增加，这一比例仍能限制它们所占的份额。",
+      "credit": "题库记述了 Kalai 的比例结论，明确排除了三角形二维面。",
+      "motivation": "排除三角形后，立方体面必须占多大比例？",
+      "statement": "对任意正整数 $k$ 和任意 $\\varepsilon>0$，在维数足够高且没有三角形二维面的简单多胞体中，组合等价于立方体的 $k$ 维面比例大于 $1-\\varepsilon$。",
+      "title": "无三角形面的简单多胞体中绝大多数面是立方体"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-065606-6C25-AsymptoticCubeFractionWithoutTriangles",
+  "review_scope": {
+    "boundary_cases": "The threshold can always be raised to k so the total count is positive.",
+    "correspondence": {
+      "conclusion": "The proportion tends to one uniformly.",
+      "correspondence": "Multiplying by the positive total gives the stated strict inequality.",
+      "definitions": "Every face of a finite real convex hull is exposed. Its trace consists of all generators on a supporting hyperplane and spans the face by convex combinations. Traces preserve and reflect inclusion, even with redundant generators. The span of differences gives affine dimension. The zero functional includes the whole polytope. A filter by face lattice type counts cubical faces exactly once.",
+      "hypotheses": "Both simplicity and absence of triangular two-faces are necessary hypotheses here.",
+      "reviewer": "site-review-k9OiTc1rBQSP_Zw3nozazgo20OAYNavHSY9rDKszwqQ",
+      "scope": "No rate is required.",
+      "source_statement": "For every integer $k\\ge1$ and every $\\varepsilon>0$, in all sufficiently high-dimensional simple polytopes without triangular two-faces, more than a fraction $1-\\varepsilon$ of the $k$-faces are combinatorially cubes."
+    },
+    "dependencies": "Use the triangle exclusion in the problem page.",
+    "domains": "The dimension tends to infinity for fixed positive k.",
+    "nonvacuity": "Hypercubes have no triangular faces.",
+    "preparer": "site-publication-5a90a2952f5d3abf0e8a0b2303619f191cfe0274",
+    "reviewer": "site-review-k9OiTc1rBQSP_Zw3nozazgo20OAYNavHSY9rDKszwqQ",
+    "source_sha256": "3f50afc342852f224bf3b488538fbe9872e01e55bed3f6a355187db3b4ef2105",
+    "target_digest": "6f7a38fc39564b81bef0bdf756f7132c4f068c3f1067e8a45a3ba705926a49db"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Gil Kalai"
+    ],
+    "locator": "Open Problem Garden, node 778, discussion 2, proportion of cubes",
+    "path": "README.md",
+    "prior_credit": "The Garden records Kalai’s proportion result under the explicit exclusion of triangles.",
+    "revision": "5a90a2952f5d3abf0e8a0b2303619f191cfe0274",
+    "sha256": "3f50afc342852f224bf3b488538fbe9872e01e55bed3f6a355187db3b4ef2105"
+  },
+  "source_digest": "3f50afc342852f224bf3b488538fbe9872e01e55bed3f6a355187db3b4ef2105",
+  "sources": {
+    "README.md": {
+      "sha256": "3f50afc342852f224bf3b488538fbe9872e01e55bed3f6a355187db3b4ef2105"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Fintype.Pi\nimport Mathlib.Order.Hom.Basic\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Data.Finset.Powerset\nimport Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs\nimport Mathlib.LinearAlgebra.Dimension.Finrank\n\nabbrev Pt778 (d : ℕ) := Fin d → ℝ\n\nnoncomputable def dim778 {d : ℕ} (S : Finset (Pt778 d)) : ℕ :=\n  Module.finrank ℝ (vectorSpan ℝ (S : Set (Pt778 d)))\n\ndef supporting778 {d : ℕ} (S T : Finset (Pt778 d)) : Prop :=\n  T.Nonempty ∧ ∃ L : Pt778 d →ₗ[ℝ] ℝ, ∃ a : ℝ,\n    (∀ x ∈ S, L x ≤ a) ∧ ∀ x ∈ S, (x ∈ T ↔ L x = a)\n\nnoncomputable def faces778 {d : ℕ} (S : Finset (Pt778 d)) (k : ℕ) :\n    Finset (Finset (Pt778 d)) := by\n  classical\n  exact S.powerset.filter fun T => supporting778 S T ∧ dim778 T = k\n\nnoncomputable def f778 {d : ℕ} (S : Finset (Pt778 d)) (k : ℕ) : ℕ :=\n  (faces778 S k).card\n\nabbrev Lattice778 {d : ℕ} (S : Finset (Pt778 d)) :=\n  {T : Finset (Pt778 d) // T ⊆ S ∧ (T = ∅ ∨ supporting778 S T)}\n\ndef same778 {d e : ℕ} (S : Finset (Pt778 d)) (T : Finset (Pt778 e)) : Prop :=\n  Nonempty (Lattice778 S ≃o Lattice778 T)\n\nnoncomputable def cube778 (k : ℕ) : Finset (Pt778 k) := by\n  classical\n  exact (Finset.univ : Finset (Fin k → Bool)).image fun b i => if b i then 1 else 0\n\nnoncomputable def incident778 {d : ℕ} (S T : Finset (Pt778 d)) (k : ℕ) : ℕ := by\n  classical\n  exact ((faces778 S k).filter fun U => U ⊆ T ∨ T ⊆ U).card\n\ndef simple778 {d : ℕ} (S : Finset (Pt778 d)) : Prop :=\n  ∀ V ∈ faces778 S 0, incident778 S V (d-1) = d\n\nnoncomputable def cubical778 {d : ℕ} (S : Finset (Pt778 d)) (k : ℕ) : ℕ := by\n  classical\n  exact ((faces778 S k).filter fun T => same778 T (cube778 k)).card\n\ndef wishpool_target_prop : Prop :=\n  ∀ k : ℕ, 1 ≤ k → ∀ ε : ℝ, 0 < ε → ∃ D : ℕ, ∀ d : ℕ, D ≤ d →\n    ∀ S : Finset (Pt778 d), S.Nonempty → dim778 S = d → simple778 S →\n      (∀ T ∈ faces778 S 2, f778 T 0 ≠ 3) →\n        (1 - ε) * (f778 S k : ℝ) < (cubical778 S k : ℝ)",
+    "state": "preparing",
+    "target_digest": "6f7a38fc39564b81bef0bdf756f7132c4f068c3f1067e8a45a3ba705926a49db"
+  },
+  "target_id": "proposition"
+}
