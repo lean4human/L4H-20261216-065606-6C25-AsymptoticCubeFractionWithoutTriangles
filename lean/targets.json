@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "6f7a38fc39564b81bef0bdf756f7132c4f068c3f1067e8a45a3ba705926a49db",
-      "source": {
-        "revision": "5a90a2952f5d3abf0e8a0b2303619f191cfe0274",
-        "path": "README.md",
-        "sha256": "3f50afc342852f224bf3b488538fbe9872e01e55bed3f6a355187db3b4ef2105",
-        "authors": [
-          "Gil Kalai"
-        ],
-        "locator": "Open Problem Garden, node 778, discussion 2, proportion of cubes",
-        "prior_credit": "The Garden records Kalai’s proportion result under the explicit exclusion of triangles."
-      },
       "reading": {
         "en": {
           "statement": "For every integer $k\\ge1$ and every $\\varepsilon>0$, in all sufficiently high-dimensional simple polytopes without triangular two-faces, more than a fraction $1-\\varepsilon$ of the $k$-faces are combinatorially cubes.",
@@ -35,7 +23,43 @@
           "title": "无三角形面的简单多胞体中绝大多数面是立方体",
           "value": "即使例外面的个数增加，这一比例仍能限制它们所占的份额。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The threshold can always be raised to k so the total count is positive.",
+        "correspondence": {
+          "conclusion": "The proportion tends to one uniformly.",
+          "correspondence": "Multiplying by the positive total gives the stated strict inequality.",
+          "definitions": "Every face of a finite real convex hull is exposed. Its trace consists of all generators on a supporting hyperplane and spans the face by convex combinations. Traces preserve and reflect inclusion, even with redundant generators. The span of differences gives affine dimension. The zero functional includes the whole polytope. A filter by face lattice type counts cubical faces exactly once.",
+          "hypotheses": "Both simplicity and absence of triangular two-faces are necessary hypotheses here.",
+          "reviewer": "site-review-k9OiTc1rBQSP_Zw3nozazgo20OAYNavHSY9rDKszwqQ",
+          "scope": "No rate is required.",
+          "source_statement": "For every integer $k\\ge1$ and every $\\varepsilon>0$, in all sufficiently high-dimensional simple polytopes without triangular two-faces, more than a fraction $1-\\varepsilon$ of the $k$-faces are combinatorially cubes."
+        },
+        "dependencies": "Use the triangle exclusion in the problem page.",
+        "domains": "The dimension tends to infinity for fixed positive k.",
+        "evidence": {
+          "audit_sha256": "353e98f1e86253d2f4179c5496f7c86a0f044dc212ae60d31d5c9e9f9d92708c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b0d4da5c17d97a63190ba1f9a638a05dc556998746a440f4f5aae9d79b2e2e88"
+        },
+        "nonvacuity": "Hypercubes have no triangular faces.",
+        "preparer": "site-publication-5a90a2952f5d3abf0e8a0b2303619f191cfe0274",
+        "reviewer": "site-review-k9OiTc1rBQSP_Zw3nozazgo20OAYNavHSY9rDKszwqQ",
+        "source_sha256": "3f50afc342852f224bf3b488538fbe9872e01e55bed3f6a355187db3b4ef2105",
+        "target_digest": "6f7a38fc39564b81bef0bdf756f7132c4f068c3f1067e8a45a3ba705926a49db"
+      },
+      "source": {
+        "authors": [
+          "Gil Kalai"
+        ],
+        "locator": "Open Problem Garden, node 778, discussion 2, proportion of cubes",
+        "path": "README.md",
+        "prior_credit": "The Garden records Kalai’s proportion result under the explicit exclusion of triangles.",
+        "revision": "5a90a2952f5d3abf0e8a0b2303619f191cfe0274",
+        "sha256": "3f50afc342852f224bf3b488538fbe9872e01e55bed3f6a355187db3b4ef2105"
+      },
+      "state": "ready",
+      "target_digest": "6f7a38fc39564b81bef0bdf756f7132c4f068c3f1067e8a45a3ba705926a49db"
     }
   }
 }
